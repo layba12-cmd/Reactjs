@@ -1,6 +1,5 @@
 
 import React from 'react';
-import { Link } from 'react-router-dom';
 
 export default function Contact() {
   return (
@@ -12,7 +11,7 @@ export default function Contact() {
 
       <button style={styles.button}>Submit</button>
 
-      <Link to="/">Back to Home</Link>
+      <a href="/">Back to Home</a>
     </div>
   );
 }
